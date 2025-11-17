@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+/* HEADER */
+
+.header {
+    background: white;
+    padding: 16px 0;
+    box-shadow: 0 1px 4px #0001;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #1d4ed8;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.btn-matricula {
+    background: #f97316;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    background: url('https://dslc.com.hk/assets/img/location/room_c_window.jpg?version=f88005c945dab2e0c6d969dd149cae80') center/cover no-repeat;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.btn-laranja {
+    background: #f97316;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-transparente {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+#hero-text {
+    transition: opacity 0.4s ease;
+}
+
+/* CURSOS */
+
+.cursos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cursos h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.cursos p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.cursos-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    width: 2000px;
+    box-shadow: 0 2px 6px #0002;
+    text-align: center;
+}
+
+.flag {
+    width: 60px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px #0002;
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* CADASTRO */
+
+.cadastro {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.form-box {
+    background: white;
+    padding: 40px;
+    border-radius: 14px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 2px 10px #0002;
+}
+
+.form-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-box p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: 500;
+    margin-top: 15px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 6px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+/* SEÇÃO AZUL */
+
+.cta-final {
+    background: linear-gradient(90deg, #2563eb, #4f75f3);
+    text-align: center;
+    padding: 70px 20px;
+    color: white;
+}
+
+.cta-final h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.cta-final p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    opacity: 0.95;
+}
+
+.btn-branco {
+    background: white;
+    color: #1e3a8a;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 3px 6px #0002;
+}
+
+.btn-branco:hover {
+    opacity: 0.85;
+}
+
+.footer {
+    background: white;
+    padding: 50px 0 20px 0;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+.footer-logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1d4ed8;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+footer hr {
+    width: 90%;
+    margin: 20px auto;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.copyright {
+    text-align: center;
+    color: #777;
+}

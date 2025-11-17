@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colégio Cambridge Trilíngue Internacional</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="icone">🎓</span> Colégio Cambridge Trilíngue Internacional
+            </div>
+
+            <nav class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="cadastro.html" class="btn-matricula">Matricule-se</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>
+                <span id="hero-text"></span>
+            </h1>
+
+            <p>Metodologia inovadora, professores nativos e resultados comprovados.<br>
+                Sua fluência está a um passo de distância.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="cadastro.html" class="btn-laranja">Comece Agora</a>
+                <a href="#cursos" class="btn-transparente">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cursos" id="cursos">
+        <h2>Nossos Cursos</h2>
+        <p class="subtitulo">Escolha o idioma que vai transformar seu futuro</p>
+
+        <div class="cursos-container">
+            <div class="card">
+            <img class="flag" src="https://flagcdn.com/w80/gb.png" alt="Bandeira do Reino Unido">
+            <h3>Inglês</h3>
+            <p>Do básico ao avançado, prepare-se para conversas reais e certificações internacionais</p>
+            <p>✓ Professores nativos e bilíngues</p>
+            <p>✓ Conversação desde o primeiro dia</p>
+            <p>✓ Material didático incluído</p>
+
+        </div>
+
+        <div class="card">
+            <img class="flag" src="https://flagcdn.com/w80/es.png" alt="Bandeira da Espanha">
+            <h3>Espanhol</h3>
+            <p>Domine o segundo idioma mais falado do mundo com metodologia eficaz</p>
+            <p>✓ Professores nativos da América Latina e Espanha</p>
+            <p>✓ Foco em comunicação real</p>
+            <p>✓ Cultura hispânica integrada</p>
+
+        </div>
+    </div>
+
+    </section>
+
+    <section class="cta-final">
+        <h2>Pronto para Começar Sua Jornada?</h2>
+        <p>Junte-se a milhares de alunos que já alcançaram fluência com a Colégio Cambridge Trilíngue Internacional</p>
+        <a href="cadastro.html" class="btn-branco">Faça Sua Matrícula Agora</a>
+    </section>
+
+<footer class="footer" id="sobre">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3 class="footer-logo">🎓 Colégio Cambridge Trilíngue Internacional</h3>
+            <p>Sua jornada para fluência em inglês e espanhol começa aqui.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contato</h4>
+            <p>📞 (11) 9999-9999</p>
+            <p>📧 contato@colegiocambridge.com.br</p>
+            <p>📍 São Paulo, SP</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Horário de Atendimento</h4>
+            <p>Segunda a Sexta: 8h às 20h</p>
+            <p>Sábado: 9h às 14h</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright"> © 2025 Colégio Cambridge Trilíngue Internacional. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    const frases = [
+        "Aprenda Inglês e Espanhol com Quem Entende",
+        "Aulas dinâmicas com professores nativos",
+        "Metodologia moderna e resultados rápidos"
+    ];
+
+    let i = 0;
+
+    function trocarFrase() {
+        const textoHero = document.getElementById("hero-text");
+        textoHero.style.opacity = 0;
+
+        setTimeout(() => {
+            textoHero.textContent = frases[i];
+            textoHero.style.opacity = 1;
+            i = (i + 1) % frases.length;
+        }, 400);
+    }
+
+    setInterval(trocarFrase, 3000);
+    trocarFrase();
+</script>
+
+</body>
+</html>
